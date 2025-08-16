@@ -1,0 +1,12 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f0f0f0"/>
+  <path d="M70,120 C70,100 130,100 130,120 L125,150 C125,160 75,160 75,150 Z" fill="#fff" stroke="#a35d15" stroke-width="2"/>
+  <ellipse cx="100" cy="120" rx="30" ry="10" fill="#a35d15" opacity="0.3"/>
+  <path d="M140,120 C150,110 160,120 150,130" fill="none" stroke="#a35d15" stroke-width="2"/>
+  <circle cx="60" cy="90" r="20" fill="#fff" stroke="#a35d15" stroke-width="2"/>
+  <ellipse cx="60" cy="90" rx="20" ry="5" fill="#a35d15" opacity="0.3"/>
+  <text x="50%" y="50%" font-family="Arial" font-size="16" 
+        text-anchor="middle" dominant-baseline="middle" fill="#333">
+    Tea Set
+  </text>
+</svg>
